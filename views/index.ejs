@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/style.css" />
+    <title>Quora Post</title>
+  </head>
+  <body>
+    <h1>Quora Post</h1>
+
+    <div class="main_body">
+      <div>
+        <% for( let post of posts) { %>
+        <div class="card">
+          <h2>@<%= post.username %></h2>
+          <h4>Id:<%=post.id %></h4>
+          <p>content is : <%= post.content %></p>
+          <div class="img_div">
+            <img src="<%= post.url %>" alt="" />
+          </div>
+          <div class="see_in_details">
+            <a href="http://localhost:8080/posts/<%= post.id %>"
+              >See in Details</a
+            >
+          </div>
+        </div>
+
+        <% } %>
+        <div class="add_post_link">
+          <a href="http://localhost:8080/posts/new">Add New Post</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

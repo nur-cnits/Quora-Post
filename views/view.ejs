@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/style.css" />
+    <title>Quora Post</title>
+  </head>
+  <body>
+    <h1>See Posts in Details</h1>
+
+    <div class="main_body">
+      <div>
+        <div class="card">
+          <h1>Username is :@<%= find.username %></h1>
+          <h4>Id:<%=find.id %></h4>
+          <p>content is : <%= find.content %></p>
+          <div class="img_div">
+            <img src="<%= find.url %>" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
