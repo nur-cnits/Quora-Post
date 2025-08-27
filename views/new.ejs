@@ -3,23 +3,45 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/new.css" />
     <title>Add post Form</title>
   </head>
   <body>
-    <form method="" action="">
-      <input
-        type="text"
-        name="username"
-        id=""
-        placeholder="Enter your username"
-      />
-      <textarea
-        name="content"
-        id=""
-        placeholder="Write your content"
-      ></textarea>
-      <textarea name="url" id="" placeholder="Submit Your img kink"></textarea>
-      <button>Submit</button>
-    </form>
+    <div class="form_div">
+      <div>
+        <form method="post" action="/posts">
+          <input
+            type="text"
+            name="username"
+            id=""
+            placeholder="Enter your username"
+            required
+          />
+          <br />
+          <br />
+          <textarea
+            name="content"
+            id=""
+            rows="5"
+            cols="36"
+            placeholder="Write your content"
+            required
+          ></textarea>
+          <br />
+          <br />
+          <textarea
+            name="url"
+            id=""
+            rows="5"
+            cols="36"
+            placeholder="Submit Your img link"
+            required
+          ></textarea>
+          <br />
+          <br />
+          <button>Submit</button>
+        </form>
+      </div>
+    </div>
   </body>
 </html>

@@ -1,0 +1,32 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+}
+
+.form_div {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  height: 400px;
+  width: 400px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
+
+input {
+  padding: 10px;
+  border-radius: 5px;
+}
+
+textarea {
+  padding: 5px;
+  border-radius: 3px;
+}
+
+button {
+  padding: 10px;
+  border-radius: 5px;
+}

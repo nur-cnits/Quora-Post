@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="/style.css" />
+    <script
+      src="https://kit.fontawesome.com/ec29bb744b.js"
+      crossorigin="anonymous"
+    ></script>
     <title>Quora Post</title>
   </head>
   <body>
@@ -13,22 +17,31 @@
       <div>
         <% for( let post of posts) { %>
         <div class="card">
-          <h2>@<%= post.username %></h2>
+          <div class="username_div">
+            <h2>@<%= post.username %></h2>
+            <h3>
+              <form method="post" action="/posts/<%= post.id %>?_method=DELETE">
+                <button>
+                  <i class="fa-solid fa-xmark" style="color: #ffffff"></i>
+                </button>
+              </form>
+            </h3>
+          </div>
+
           <h4>Id:<%=post.id %></h4>
           <p>content is : <%= post.content %></p>
           <div class="img_div">
             <img src="<%= post.url %>" alt="" />
           </div>
           <div class="see_in_details">
-            <a href="http://localhost:8080/posts/<%= post.id %>"
-              >See in Details</a
-            >
+            <a href="/posts/<%=post.id %>">See in Details</a>
+            <a href="/posts/<%=post.id %>/edit">Edit post</a>
           </div>
         </div>
 
         <% } %>
         <div class="add_post_link">
-          <a href="http://localhost:8080/posts/new">Add New Post</a>
+          <a href="/posts/new">Add New Post</a>
         </div>
       </div>
     </div>

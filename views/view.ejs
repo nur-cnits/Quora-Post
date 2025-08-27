@@ -12,12 +12,20 @@
     <div class="main_body">
       <div>
         <div class="card">
-          <h1>Username is :@<%= find.username %></h1>
-          <h4>Id:<%=find.id %></h4>
-          <p>content is : <%= find.content %></p>
+          <% if (find) { %>
+          <h1>Username is : @<%= find.username %></h1>
+          <h4>Id: <%= find.id %></h4>
+          <p>Content is : <%= find.content %></p>
           <div class="img_div">
-            <img src="<%= find.url %>" alt="" />
+            <% if (find.url) { %>
+            <img src="<%= find.url %>" alt="post image" />
+            <% } else { %>
+            <img src="" alt="placeholder" />
+            <% } %>
           </div>
+          <% } else { %>
+          <h2>Post not found!</h2>
+          <% } %>
         </div>
       </div>
     </div>

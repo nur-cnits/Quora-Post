@@ -12,19 +12,47 @@ h2 {
   color: rgb(47, 226, 47);
 }
 
+p {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h4 {
+  font-family: cursive;
+}
+
 .main_body {
   display: flex;
   align-items: center;
   justify-content: center;
 }
 .card {
-  height: 440px;
+  height: auto;
   width: 500px;
   background-color: rgb(33, 33, 33);
   border-radius: 10px;
   padding: 30px;
   margin-top: 15px;
   color: white;
+}
+
+.username_div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.username_div h3 button {
+  height: 40px;
+  width: 40px;
+  background-color: rgb(209, 30, 14);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+
+i {
+  font-size: 30px;
 }
 
 .img_div {
@@ -40,27 +68,39 @@ img {
   height: 250px;
 }
 
-.add_post_link {
-  background-color: aliceblue;
-  font-size: bold;
-  padding: 9px;
-  border-radius: 5px;
-  width: 110px;
-  margin: 30px 30px;
-  margin-left: 220px;
+.see_in_details {
+  width: 100%;
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-around;
 }
 
-.see_in_details {
+.see_in_details a {
   background-color: aliceblue;
   font-size: bold;
   padding: 6px;
   border-radius: 5px;
-  width: 100px;
-  margin-top: 30px;
+  color: black;
+  font-weight: 400;
 }
 
 a {
   text-decoration: none;
   font-family: sans-serif;
   font-weight: 500;
+}
+
+.add_post_link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add_post_link a {
+  background-color: aliceblue;
+  font-size: bold;
+  padding: 9px;
+  border-radius: 5px;
+  width: 110px;
+  margin: 30px 30px;
 }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/new.css" />
+    <title>Add post Form</title>
+  </head>
+  <body>
+    <div class="form_div">
+      <div>
+        <form method="post" action="/posts/<%= find.id %>?_method=PATCH">
+          <h2>Username:@<%=find.username %></h2>
+          <textarea
+            name="content"
+            id=""
+            rows="5"
+            cols="36"
+            placeholder=""
+            required
+          >
+<%= find.content %></textarea
+          >
+          <br />
+          <br />
+          <textarea
+            name="url"
+            id=""
+            rows="5"
+            cols="36"
+            placeholder="Submit Your img link"
+            required
+          >
+<%= find.url %></textarea
+          >
+          <br />
+          <br />
+          <button>Submit</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
